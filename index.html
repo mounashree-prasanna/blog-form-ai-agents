@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css"/>
+        <title>HW1-Mounashree Prasanna</title>
+    </head>
+    <body>
+        <h1>My Blog</h1>
+
+        <form id="blogForm" action="">
+            <!-- <label for="">Blog Title *</label><br /> -->
+            <input id="blogTitle" type="text" placeholder="Enter the title of your blog" required><br>
+
+            <!-- <label for="">Author Name *</label><br /> -->
+            <input id="name" type="text" placeholder="Enter your name" required><br>
+
+            <!-- <label for="">Email address *</label><br /> -->
+            <input id="email" type="email" placeholder="Enter your email" required><br>
+
+            <!-- <label for="">Content *</label><br /> -->
+            <textarea id="blogContent" placeholder="Write your content here…" required></textarea>
+            
+            <!-- <label for="feedbackMessage">Category </label><br> -->
+            <select required>
+                <option value="" disabled selected>Choose</option>
+                <option >Technology</option>
+                <option >Lifestyle</option>
+                <option >Travel</option>
+                <option >Education</option>
+            </select><br>
+
+            <input id="termsCheckbox" type="checkbox">
+            <label >I agree to the terms and conditions. </label><br>
+
+            <button id="formSubmit" type="submit">Publish blog</button>
+        </form>
+
+    <script src="script.js"></script>
+    </body>
+</html>
